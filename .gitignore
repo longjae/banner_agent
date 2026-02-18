@@ -1,0 +1,6 @@
+# Python-generated files
+.venv
+__pycache__
+*.pyc
+
+gcp_key.json
